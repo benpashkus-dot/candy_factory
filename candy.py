@@ -32,6 +32,7 @@ price=pr1+pr2+pr3+pr4
 orprice=price
 
 delivery2=0
+discount=False
 
 if xlpack>=3:
     price=price*0.90
