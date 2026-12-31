@@ -38,7 +38,7 @@ if xlpack>=3:
 if member=="yes":
     if price>=200:
         price=price-15
-        discount=true
+        discount=True
 if delivery=="no" :       
     if price<300:
         delivery2=25
@@ -65,7 +65,7 @@ price=price+delivery2
 print (f"the order is {wheigtkg} kg and costs {price} nis")
 print (f"your original price was {orprice} nis ")
 
-if discount=true:
+if discount:
     print ("you got a 15 nis discount as a member and over 200 nis")
 if xlpack>=3:
     print("you got a 10percent discount for buying 3plus big boxes")
