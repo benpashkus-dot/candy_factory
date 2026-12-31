@@ -34,7 +34,7 @@ orprice=price
 delivery2=0
 
 if xlpack>=3:
-    price=price/0.90
+    price=price*0.90
 if member=="yes":
     if price>=200:
         price=price-15
